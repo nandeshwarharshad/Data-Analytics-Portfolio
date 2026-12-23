@@ -1,5 +1,5 @@
 #Data Analytics protfolio
-Hi, I'm Harshad Nandeshwar.
+Hi, .
 
 ## Skills
 - Excel
